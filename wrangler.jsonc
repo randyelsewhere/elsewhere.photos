@@ -5,5 +5,7 @@
   "assets": {
     "directory": "./public",
     "html_handling": "drop-trailing-slash"
-  }
+  },
+  // Required by Cloudflare's branch previews (wrangler preview). Empty on purpose.
+  "previews": {}
 }
