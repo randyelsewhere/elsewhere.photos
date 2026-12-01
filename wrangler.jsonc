@@ -1,0 +1,9 @@
+// Cloudflare Workers config: a static site, no server code, no build step.
+{
+  "name": "elsewhere-photos",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "drop-trailing-slash"
+  }
+}
